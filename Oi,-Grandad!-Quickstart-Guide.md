@@ -1,4 +1,4 @@
-Please note, this guide assumes some familiarity with [Granular_synthesis](https://en.wikipedia.org/wiki/Granular_synthesis)
+Please note, this guide assumes some familiarity with [Granular synthesis](https://en.wikipedia.org/wiki/Granular_synthesis)
 
 **Loading and replacing samples**
 
