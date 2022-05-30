@@ -12,15 +12,15 @@ You can use your own samples, or select one from the included library.
 
 ![granular](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true)
 
-Waveform: the currently loaded sample
-Volume: loudness
-Position: Sets the current start position of the sample
-Grain: The size of each grain, small to large
-Pitch: A simple pitch control 
-Dense: The density, or number of grains occurring at a given time
-Spread: Position grains randomly in the stereo field 
-Detune: Detune grains from the base pitch**
-Mod: Sets the modulation destination and amount
+* Waveform: the currently loaded sample
+* Volume: loudness
+* Position: Sets the current start position of the sample
+* Grain: The size of each grain, small to large
+* Pitch: A simple pitch control 
+* Dense: The density, or number of grains occurring at a given time
+* Spread: Position grains randomly in the stereo field 
+* Detune: Detune grains from the base pitch**
+* Mod: Sets the modulation destination and amount
 
 * In general, low vaules will sound "grainy" while higher values will be closer to the original sound 
 
@@ -36,13 +36,13 @@ A simple low pass filter with modulation controls.
 
 This section includes a pan control, AR envelope and delay.
 
-Pan: pans the signal from left to right 
-Attack: the attack stage of the envelope
-Release: the release stage of the envelope 
-Time: The delay time
-Feed: feedback control
-Mix: mixes in the effect signal
-Sync: On Syncs the delay time to musical divisions, off is MS
+* Pan: pans the signal from left to right 
+* Attack: the attack stage of the envelope
+* Release: the release stage of the envelope 
+* Time: The delay time
+* Feed: feedback control
+* Mix: mixes in the effect signal
+* Sync: On Syncs the delay time to musical divisions, off is MS
 
 **Cycle**
 
@@ -56,9 +56,9 @@ With the cycle switch turn to off the sample will play with each successive note
 
 A Low Frequency Oscillator that can be used to modulate various parameters.
 
-Speed: the rate of the oscillator. Low is slow, high is fast. 
-Shape: The shape of the waveform
-Sync: Syncs the LFO to a master clock
+* Speed: the rate of the oscillator. Low is slow, high is fast. 
+* Shape: The shape of the waveform
+* Sync: Syncs the LFO to a master clock
 
 **Sequencer**
 
@@ -66,11 +66,11 @@ Sync: Syncs the LFO to a master clock
 
 A 16 step sequencer that can be used to modulate various parameters.
 
-Tempo: The rate at which the sequencer goes from one step to the next
-Mult: Multiplies the tempo
-Dir: Sets the direction and number of steps
-Skew: ??
-Smooth: Smooths the output signal 
+* Tempo: The rate at which the sequencer goes from one step to the next
+* Mult: Multiplies the tempo
+* Dir: Sets the direction and number of steps
+* Skew: ??
+* Smooth: Smooths the output signal 
 
 **Looping Envelopes**
 
@@ -78,10 +78,10 @@ Smooth: Smooths the output signal
 
 An AR envelope that repeats after the end of the release stage.
 
-Attack: the attack stage of the envelope
-Release: the release stage of the envelope 
-Tempo: The rate at which the envelope goes from one stage to the next
-Mult: Multiplies the tempo
+* Attack: the attack stage of the envelope
+* Release: the release stage of the envelope 
+* Tempo: The rate at which the envelope goes from one stage to the next
+* Mult: Multiplies the tempo
 
 **Drone Mode**
 
