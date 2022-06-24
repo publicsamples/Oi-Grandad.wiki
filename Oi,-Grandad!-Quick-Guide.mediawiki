@@ -1,0 +1,75 @@
+<p>Please note, this guide assumes some familiarity with <a href="https://en.wikipedia.org/wiki/Granular_synthesis">Granular synthesis</a></p>
+
+<p>Oi, Grandad! is a four voice granular synthesiser with extensive modulation options.</p>
+
+<p><strong>The Synth section</strong></p><table><tbody><tr><th></th><th></th></tr><tr><td>Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.<ul><li><b>Waveform</b>: the currently loaded sample</li><li><b>Volume</b>: loudness</li><li><b>Position</b>: Sets the current start position of the sample</li><li><b>Grain</b>: The size of each grain, small to large</li><li><b>Pitch</b>: A simple pitch control </li><li><b>Dense</b>: The density, or number of grains occurring at a given time</li><li><b>Spread</b>: Position grains randomly in the stereo field </li><li><b>Detune</b>: Detune grains from the base pitch</li><li><b>Mod</b>: Sets the modulation destination and amount</li><li><b>Filter</b>: A simple multimode filter </li><li><b>Pan</b>: pans the signal from left to right</li><li><b>Attack</b>: the attack stage of the envelope</li><li><b>Release</b>: the release stage of the envelope</li><li><b>Time</b>: The delay time</li><li><b>Feed</b>: feedback control</li><li><b>Mix</b>: mixes in the effect signa</li>
+
+<li><b>Sync</b>: On Syncs the delay time to musical divisions, off is MS</li>
+
+<li><b>Cycle</b>: With the cycle switch turn to off the sample will play with each successive note played, when it’s turned on it will trigger every 4th note. When all 4 voices are set to Cycle we have 4 voice polyphony.</li></ul></td><td><table>
+
+<tbody>
+
+<tr><td><img src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" alt="granular"></td></tr>
+
+</tbody>
+
+</table></td></tr></tbody></table><table><tbody><tr><th></th><th></th></tr><tr><td><strong>LFO</strong><p><img src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/lfo.png?raw=true" alt="LFO"></p>
+
+<p>A Low Frequency Oscillator that can be used to modulate various parameters.</p>
+
+<ul>
+
+<li>Speed: the rate of the oscillator. Low is slow, high is fast.</li>
+
+<li>Shape: The shape of the waveform</li>
+
+<li>Sync: Syncs the LFO to a master clock</li>
+
+</ul><p></p><p><strong>Sequencer</strong></p>
+
+<p><img src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/seq.png?raw=true" alt="seq"></p>
+
+<p>A 16 step sequencer that can be used to modulate various parameters.</p>
+
+<ul>
+
+<li>Tempo: The rate at which the sequencer goes from one step to the next</li>
+
+<li>Mult: Multiplies the tempo</li>
+
+<li>Dir: Sets the direction and number of steps</li>
+
+<li>Skew: ??</li>
+
+<li>Smooth: Smooths the output signal</li>
+
+</ul></td><td><b>Looping Envelopes</b><p><img src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/loopenv.png?raw=true" alt="loopenve"></p><p>An AR envelope that repeats after the end of the release stage.</p><ul><li>Attack: the attack stage of the envelope</li><li>Release: the release stage of the envelope</li><li>Tempo: The rate at which the envelope goes from one stage to the next</li><li>Mult: Multiplies the tempo</li></ul><p><b>Page 2</b></p><p><img src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/drone.png?raw=true" alt="drone"></p><p>Pressing the Page 2 button reveals an additional layer of settings.</p><p><b>Drone Mode</b></p><p><img src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/drone.png?raw=true" alt="drone"></p><p>When the Drone button is enabled Oi, Grandad! will hold a note until the button is disabled. </p><p>To Sustain all four voices at once make sure each has “Cycle” set to off.</p><p><b>Macros</b></p><p><img src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/macro2.png?raw=true" alt="drone"></p><p>To Sustain all four voices at once make sure each has “Cycle” set to off.</p></td></tr></tbody></table><table>
+
+<tbody>
+
+<tr><td></td><td></td>
+
+</tr>
+
+</tbody>
+
+<tbody>
+
+<tr><td></td><td><ul>
+
+<li></li>
+
+</ul><p></p><p></p>
+
+<p></p>
+
+<p></p><p></p></td>
+
+</tr>
+
+</tbody>
+
+</table><table><tbody><tr><th><img src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/page.png?raw=true" alt="seq"></th><th><strong>Page 2</strong><p>Pressing the Page 2 button reveals an additional layer of options.</p><p></p>
+
+<p><b>Settings</b></p><p>Various Audio/MIDI settings.</p><p><b>Presets</b></p><p>Save, load and manage presets </p><p></p></th></tr></tbody></table>
