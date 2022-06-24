@@ -7,7 +7,7 @@
 <table border="0" cellpadding="1" cellspacing="1">
 	<tbody>
 		<tr>
-			<td style>Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
+			<td style="width:565px">Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
 			<ul>
 				<li><strong>Waveform</strong>: the currently loaded sample</li>
 				<li><strong>Volume</strong>: loudness</li>
@@ -59,7 +59,7 @@
 				<li>Smooth: Smooths the output signal</li>
 			</ul>
 			</td>
-			<td style>
+			<td style="width:619px">
 			<p><img alt="granular" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" /></p>
 
 			<p>&nbsp;</p>
@@ -100,4 +100,3 @@
 		</tr>
 	</tbody>
 </table>
-
