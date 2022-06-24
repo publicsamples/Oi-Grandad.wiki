@@ -7,7 +7,7 @@
 <table border="0" cellpadding="1" cellspacing="1" style="width:100%">
 	<tbody>
 		<tr>
-			<td style="width:597px">Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
+			<td style="width:475px">Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
 			<ul>
 				<li><strong>Waveform</strong>: the currently loaded sample</li>
 				<li><strong>Volume</strong>: loudness</li>
@@ -28,39 +28,11 @@
 				<li><strong>Sync</strong>: On Syncs the delay time to musical divisions, off is MS</li>
 				<li><strong>Cycle</strong>: With the cycle switch turn to off the sample will play with each successive note played, when it&rsquo;s turned on it will trigger every 4th note. When all 4 voices are set to Cycle we have 4 voice polyphony.</li>
 			</ul>
-			</td>
-			<td style="width:587px"><img alt="granular" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" /></td>
-		</tr>
-	</tbody>
-</table>
 
-<table>
-	<tbody>
-		<tr>
-			<th style="width: 479px;">&nbsp;</th>
-			<th style="width: 702px;">&nbsp;</th>
-		</tr>
-		<tr>
-			<td style="width:479px">
-			<ul>
-				<li>&nbsp;</li>
-			</ul>
-			</td>
-			<td style="width:702px">
 			<p>&nbsp;</p>
-			</td>
-		</tr>
-	</tbody>
-</table>
 
-<table style="width:1195px">
-	<tbody>
-		<tr>
-			<th style="width:549px">&nbsp;</th>
-			<th style="width:630px">&nbsp;</th>
-		</tr>
-		<tr>
-			<td style="width:549px"><strong>LFO</strong>
+			<p><strong>LFO</strong></p>
+
 			<p><img alt="LFO" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/lfo.png?raw=true" /></p>
 
 			<p>A Low Frequency Oscillator that can be used to modulate various parameters.</p>
@@ -87,7 +59,13 @@
 				<li>Smooth: Smooths the output signal</li>
 			</ul>
 			</td>
-			<td style="width:630px"><strong>Looping Envelopes</strong>
+			<td style="width:709px">
+			<p><img alt="granular" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" /></p>
+
+			<p>&nbsp;</p>
+
+			<p><strong>Looping Envelopes</strong></p>
+
 			<p><img alt="loopenve" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/loopenv.png?raw=true" /></p>
 
 			<p>An AR envelope that repeats after the end of the release stage.</p>
@@ -101,7 +79,7 @@
 
 			<p><strong>Page 2</strong></p>
 
-			<p><img alt="drone" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/drone.png?raw=true" /></p>
+			<p><img alt="drone" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/pg2btn.png?raw=true" /></p>
 
 			<p>Pressing the Page 2 button reveals an additional layer of settings.</p>
 
@@ -115,9 +93,47 @@
 
 			<p><strong>Macros</strong></p>
 
-			<p><img alt="drone" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/macro2.png?raw=true" /></p>
+			<p><img alt="drone" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/macro.png?raw=true" /></p>
 
 			<p>To Sustain all four voices at once make sure each has &ldquo;Cycle&rdquo; set to off.</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<table>
+	<tbody>
+		<tr>
+			<th style="width:479px">&nbsp;</th>
+			<th style="width:702px">
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+			</th>
+		</tr>
+		<tr>
+			<td style="width:479px">&nbsp;</td>
+			<td style="width:702px">
+			<p>&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<table style="width:1195px">
+	<tbody>
+		<tr>
+			<th style="width:549px">&nbsp;</th>
+			<th style="width:630px">&nbsp;</th>
+		</tr>
+		<tr>
+			<td style="width:549px">
+			<ul>
+				<li>&nbsp;</li>
+			</ul>
+			</td>
+			<td style="width:630px">
+			<p>&nbsp;</p>
 			</td>
 		</tr>
 	</tbody>
@@ -174,4 +190,3 @@
 		</tr>
 	</tbody>
 </table>
-
