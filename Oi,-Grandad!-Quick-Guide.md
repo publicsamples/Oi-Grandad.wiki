@@ -1,54 +1,22 @@
+
 Please note, this guide assumes some familiarity with [Granular synthesis](https://en.wikipedia.org/wiki/Granular_synthesis)
 
 Oi, Grandad! is a four voice granular synthesiser with extensive modulation options. 
 
+**The Synth section**
+|  |  |
+|----|---|
+|Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time. |![granular](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true)  |
 
-|The Synth section  |  |
-|--|---|
-|Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.<p style="margin-left:0; margin-right:0">&nbsp;<br>
-
-<p><strong>Waveform</strong>: the currently loaded sample<br>
-
-<p><strong>Volume</strong>: loudness<br>
-
-<p><strong>Position</strong>: Sets the current start position of the sample<br>
-
-<p><strong>Grain</strong>: The size of each grain, small to large<br>
-
-<p><strong>Pitch</strong>: A simple pitch control<br>
-
-<p><strong>Dense</strong>: The density, or number of grains occurring at a given time<br>
-
-<p><strong>Spread</strong>: Position grains randomly in the stereo field<br>
-
-<p><strong>Detune</strong>: Detune grains from the base pitch<br>
-
-<p><strong>Mod</strong>: Sets the modulation destination and amount<br>
-
-<p><strong>Filter</strong>: A simple multimode filter<br>
-
-<p><strong>Pan</strong>: pans the signal from left to right<br>
-
-<p><strong>Attack</strong>: the attack stage of the envelope<br>
-
-<p><strong>Release</strong>: the release stage of the envelope<br>
-
-<p><strong>Time</strong>: The delay time<br>
-
-<p><strong>Feed</strong>: feedback control<br>
-
-<p><strong>Mix</strong>: mixes in the effect signa<br>
-
-<p><strong>Sync</strong>: On Syncs the delay time to musical divisions, off is MS<br>
-
-<p><strong>Cycle</strong>: With the cycle switch turn to off the sample will play with each successive note played, when it&rsquo;s turned on it will trigger every 4th note. When all 4 voices are set to Cycle we have 4 voice polyphony.<br>
-
-<p style="margin-left:0; margin-right:0">&nbsp;<br></p>
- |![granular](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true)<p><strong>Waveform</strong>: the currently loaded sample</p>
-
-   |
-
-
+* Waveform: the currently loaded sample
+* Volume: loudness
+* Position: Sets the current start position of the sample
+* Grain: The size of each grain, small to large
+* Pitch: A simple pitch control 
+* Dense: The density, or number of grains occurring at a given time
+* Spread: Position grains randomly in the stereo field 
+* Detune: Detune grains from the base pitch**
+* Mod: Sets the modulation destination and amount  
 
 |Filter| Amp |
 |--|--|
