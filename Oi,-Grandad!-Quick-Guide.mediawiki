@@ -4,10 +4,10 @@
 
 <p><strong>The Synth section</strong></p>
 
-<table border="0" cellpadding="1" cellspacing="1" style="width:100%">
+<table border="0" cellpadding="1" cellspacing="1">
 	<tbody>
 		<tr>
-			<td style="width:30%">Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
+			<td style>Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
 			<ul>
 				<li><strong>Waveform</strong>: the currently loaded sample</li>
 				<li><strong>Volume</strong>: loudness</li>
@@ -59,7 +59,7 @@
 				<li>Smooth: Smooths the output signal</li>
 			</ul>
 			</td>
-			<td style="width:50%">
+			<td style>
 			<p><img alt="granular" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" /></p>
 
 			<p>&nbsp;</p>
