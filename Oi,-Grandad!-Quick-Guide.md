@@ -5,16 +5,8 @@ Oi, Grandad! is a four voice granular synthesiser with extensive modulation opti
 
 **The Synth section**
 |  |  |
-|--|--|
-|Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time. |![granular](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true) * Waveform: the currently loaded sample
-* Volume: loudness
-* Position: Sets the current start position of the sample
-* Grain: The size of each grain, small to large
-* Pitch: A simple pitch control 
-* Dense: The density, or number of grains occurring at a given time
-* Spread: Position grains randomly in the stereo field 
-* Detune: Detune grains from the base pitch**
-* Mod: Sets the modulation destination and amount    |
+|---|----|
+|Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time. |![granular](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true)    |
 
 
 
