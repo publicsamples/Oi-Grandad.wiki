@@ -7,7 +7,7 @@
 <table border="0" cellpadding="1" cellspacing="1" style="width:100">
 	<tbody>
 		<tr>
-			<td style="width:50">Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
+			<td style="width:30%">Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
 			<ul>
 				<li><strong>Waveform</strong>: the currently loaded sample</li>
 				<li><strong>Volume</strong>: loudness</li>
