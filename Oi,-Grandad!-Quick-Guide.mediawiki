@@ -2,12 +2,16 @@
 
 <p>Oi, Grandad! is a four voice granular synthesiser with extensive modulation options.</p>
 
-<p><strong>The Synth section</strong></p>
+<p>&nbsp;</p>
 
 <table border="0" cellpadding="1" cellspacing="1">
 	<tbody>
 		<tr>
-			<td style="width:609px">Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
+			<td style="width:609px">
+			<h2><strong>The Synth section</strong></h2>
+
+			<p>Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.</p>
+
 			<ul>
 				<li><strong>Waveform</strong>: the currently loaded sample</li>
 				<li><strong>Volume</strong>: loudness</li>
@@ -29,15 +33,41 @@
 				<li><strong>Cycle</strong>: With the cycle switch turn to off the sample will play with each successive note played, when it&rsquo;s turned on it will trigger every 4th note. When all 4 voices are set to Cycle we have 4 voice polyphony.</li>
 			</ul>
 
-			<p><img alt="granular" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" /></p>
+			<p><img alt="granular" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" style="float:left; height:60%; width:60%" /></p>
 
-			<p><strong>Page 2</strong></p>
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<h2><strong>Page 2</strong></h2>
 
 			<p><img alt="drone" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/pg2btn.png?raw=true" /></p>
 
 			<p>Pressing the Page 2 button reveals an additional layer of settings.</p>
 
-			<p><strong>Drone Mode</strong></p>
+			<h2><strong>Drone Mode</strong></h2>
 
 			<p><img alt="drone" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/drone.png?raw=true" /></p>
 
@@ -45,7 +75,7 @@
 
 			<p>To Sustain all four voices at once make sure each has &ldquo;Cycle&rdquo; set to off.</p>
 
-			<p><strong>Macros</strong></p>
+			<h2><strong>Macros</strong></h2>
 
 			<p><img alt="drone" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/macro.png?raw=true" /></p>
 
@@ -57,11 +87,11 @@
 			<td style="width:575px">
 			<p>&nbsp;</p>
 
-			<p><strong>LFO</strong></p>
-
-			<p><img alt="LFO" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/lfo.png?raw=true" /></p>
+			<h2><strong>LFO</strong></h2>
 
 			<p>A Low Frequency Oscillator that can be used to modulate various parameters.</p>
+
+			<p><img alt="LFO" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/lfo.png?raw=true" /></p>
 
 			<ul>
 				<li>Speed: the rate of the oscillator. Low is slow, high is fast.</li>
@@ -69,7 +99,7 @@
 				<li>Sync: Syncs the LFO to a master clock</li>
 			</ul>
 
-			<p><strong>Sequencer</strong></p>
+			<h2><strong>Sequencer</strong></h2>
 
 			<p><img alt="seq" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/seq.png?raw=true" /></p>
 
@@ -79,13 +109,13 @@
 				<li>Tempo: The rate at which the sequencer goes from one step to the next</li>
 				<li>Mult: Multiplies the tempo</li>
 				<li>Dir: Sets the direction and number of steps</li>
-				<li>Skew: ??</li>
+				<li>Skew: warps the tempo signal</li>
 				<li>Smooth: Smooths the output signal</li>
 			</ul>
 
 			<p>&nbsp;</p>
 
-			<p><strong>Looping Envelopes</strong></p>
+			<h2><strong>Looping Envelopes</strong></h2>
 
 			<p><img alt="loopenve" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/loopenv.png?raw=true" /></p>
 
@@ -97,6 +127,16 @@
 				<li>Tempo: The rate at which the envelope goes from one stage to the next</li>
 				<li>Mult: Multiplies the tempo</li>
 			</ul>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
+
+			<p>&nbsp;</p>
 
 			<p>&nbsp;</p>
 			</td>
