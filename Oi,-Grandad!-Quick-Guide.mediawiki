@@ -137,27 +137,3 @@
 
 <p>&nbsp;</p>
 
-<table style="width:1198px">
-	<thead>
-		<tr>
-			<th style="width: 641px;">Filter</th>
-			<th style="width: 541px;">Amp</th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td style="width:641px">
-			<p>&nbsp;</p>
-			</td>
-			<td style="width:541px">
-			<p>&nbsp;</p>
-			</td>
-		</tr>
-	</tbody>
-</table>
-
-<ul>
-	<li>&nbsp;</li>
-</ul>
-
-<p>&nbsp;</p>
