@@ -5,7 +5,46 @@ Oi, Grandad! is a four voice granular synthesiser with extensive modulation opti
 
 |The Synth section  |  |
 |--|---|
-|Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time. |![granular](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true)    |
+|Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time. |![granular](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true) <p style="margin-left:0; margin-right:0">&nbsp;</p>
+
+<p><strong>Waveform</strong>: the currently loaded sample</p>
+
+<p><strong>Volume</strong>: loudness</p>
+
+<p><strong>Position</strong>: Sets the current start position of the sample</p>
+
+<p><strong>Grain</strong>: The size of each grain, small to large</p>
+
+<p><strong>Pitch</strong>: A simple pitch control</p>
+
+<p><strong>Dense</strong>: The density, or number of grains occurring at a given time</p>
+
+<p><strong>Spread</strong>: Position grains randomly in the stereo field</p>
+
+<p><strong>Detune</strong>: Detune grains from the base pitch</p>
+
+<p><strong>Mod</strong>: Sets the modulation destination and amount</p>
+
+<p><strong>Filter</strong>: A simple multimode filter</p>
+
+<p><strong>Pan</strong>: pans the signal from left to right</p>
+
+<p><strong>Attack</strong>: the attack stage of the envelope</p>
+
+<p><strong>Release</strong>: the release stage of the envelope</p>
+
+<p><strong>Time</strong>: The delay time</p>
+
+<p><strong>Feed</strong>: feedback control</p>
+
+<p><strong>Mix</strong>: mixes in the effect signa</p>
+
+<p><strong>Sync</strong>: On Syncs the delay time to musical divisions, off is MS</p>
+
+<p><strong>Cycle</strong>: With the cycle switch turn to off the sample will play with each successive note played, when it&rsquo;s turned on it will trigger every 4th note. When all 4 voices are set to Cycle we have 4 voice polyphony.</p>
+
+<p style="margin-left:0; margin-right:0">&nbsp;</p>
+   |
 
 
 
