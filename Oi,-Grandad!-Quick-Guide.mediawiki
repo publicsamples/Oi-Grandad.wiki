@@ -2,8 +2,6 @@
 
 <p>Oi, Grandad! is a four voice granular synthesiser with extensive modulation options.</p>
 
-<p>&nbsp;</p>
-
 <table border="0" cellpadding="1" cellspacing="1">
 	<tbody>
 		<tr>
@@ -33,35 +31,7 @@
 				<li><strong>Cycle</strong>: With the cycle switch turn to off the sample will play with each successive note played, when it&rsquo;s turned on it will trigger every 4th note. When all 4 voices are set to Cycle we have 4 voice polyphony.</li>
 			</ul>
 
-			<p><img alt="granular" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" style="float:left; height:60%; width:60%" /></p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<h2><strong>Page 2</strong></h2>
+			<p><strong>Page 2</strong></p>
 
 			<p><img alt="drone" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/pg2btn.png?raw=true" /></p>
 
@@ -85,11 +55,21 @@
 			</ul>
 			</td>
 			<td style="width:575px">
-			<p>&nbsp;</p>
+			<p><img alt="granular" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" style="float:left" /></p>
+
+			<h2>&nbsp;</h2>
+
+			<h2>&nbsp;</h2>
+
+			<h2>&nbsp;</h2>
+
+			<h2>&nbsp;</h2>
+
+			<h2>&nbsp;</h2>
 
 			<h2><strong>LFO</strong></h2>
 
-			<p>A Low Frequency Oscillator that can be used to modulate various parameters.</p>
+			<p>A LowFrequency Oscillator that can be used to modulate various parameters.</p>
 
 			<p><img alt="LFO" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/lfo.png?raw=true" /></p>
 
@@ -127,18 +107,6 @@
 				<li>Tempo: The rate at which the envelope goes from one stage to the next</li>
 				<li>Mult: Multiplies the tempo</li>
 			</ul>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
-			<p>&nbsp;</p>
 			</td>
 		</tr>
 	</tbody>
