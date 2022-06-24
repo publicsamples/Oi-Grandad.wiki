@@ -1,113 +1,76 @@
-<p>Please note, this guide assumes some familiarity with <a href="https://en.wikipedia.org/wiki/Granular_synthesis">Granular synthesis</a></p>
 
-<p>Oi, Grandad! is a four voice granular synthesiser with extensive modulation options.</p>
+Please note, this guide assumes some familiarity with [Granular synthesis](https://en.wikipedia.org/wiki/Granular_synthesis)
 
-<table border="0" cellpadding="1" cellspacing="1">
-	<tbody>
-		<tr>
-			<td style="width:609px">
-			<h2><strong>The Synth section</strong></h2>
+Oi, Grandad! is a four voice granular synthesiser with extensive modulation options. 
 
-			<p>Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.</p>
+**The Synth section**
+|  |  |
+|--|--|
+|Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time. |![granular](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true)  |
 
-			<ul>
-				<li><strong>Waveform</strong>: the currently loaded sample</li>
-				<li><strong>Volume</strong>: loudness</li>
-				<li><strong>Position</strong>: Sets the current start position of the sample</li>
-				<li><strong>Grain</strong>: The size of each grain, small to large</li>
-				<li><strong>Pitch</strong>: A simple pitch control</li>
-				<li><strong>Dense</strong>: The density, or number of grains occurring at a given time</li>
-				<li><strong>Spread</strong>: Position grains randomly in the stereo field</li>
-				<li><strong>Detune</strong>: Detune grains from the base pitch</li>
-				<li><strong>Mod</strong>: Sets the modulation destination and amount</li>
-				<li><strong>Filter</strong>: A simple multimode filter</li>
-				<li><strong>Pan</strong>: pans the signal from left to right</li>
-				<li><strong>Attack</strong>: the attack stage of the envelope</li>
-				<li><strong>Release</strong>: the release stage of the envelope</li>
-				<li><strong>Time</strong>: The delay time</li>
-				<li><strong>Feed</strong>: feedback control</li>
-				<li><strong>Mix</strong>: mixes in the effect signa</li>
-				<li><strong>Sync</strong>: On Syncs the delay time to musical divisions, off is MS</li>
-				<li><strong>Cycle</strong>: With the cycle switch turn to off the sample will play with each successive note played, when it&rsquo;s turned on it will trigger every 4th note. When all 4 voices are set to Cycle we have 4 voice polyphony.</li>
-			</ul>
+* Waveform: the currently loaded sample
+* Volume: loudness
+* Position: Sets the current start position of the sample
+* Grain: The size of each grain, small to large
+* Pitch: A simple pitch control 
+* Dense: The density, or number of grains occurring at a given time
+* Spread: Position grains randomly in the stereo field 
+* Detune: Detune grains from the base pitch**
+* Mod: Sets the modulation destination and amount  
 
-			<p><strong>Page 2</strong></p>
+|Filter| Amp |
+|--|--|
+|   ![filter](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/filter.png?raw=true)  A simple multi-mode Filter   |![amp](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/Amp.png?raw=true) This section includes a pan control, AR envelope and delay.  
 
-			<p><img alt="drone" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/pg2btn.png?raw=true" /></p>
+* Pan: pans the signal from left to right 
+* Attack: the attack stage of the envelope
+* Release: the release stage of the envelope 
+* Time: The delay time
+* Feed: feedback control
+* Mix: mixes in the effect signal
+* Sync: On Syncs the delay time to musical divisions, off is MS
 
-			<p>Pressing the Page 2 button reveals an additional layer of settings.</p>
+**Cycle**
 
-			<h2><strong>Drone Mode</strong></h2>
+![Cycle](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/cycle.png?raw=true)
 
-			<p><img alt="drone" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/drone.png?raw=true" /></p>
+With the cycle switch turn to off the sample will play with each successive note played, when it's turned on it will trigger every 4th note. When all 4 voices are set to Cycle we have 4 voice polyphony.
 
-			<p>When the Drone button is enabled Oi, Grandad! will hold a note until the button is disabled.</p>
+**LFO**
 
-			<p>To Sustain all four voices at once make sure each has &ldquo;Cycle&rdquo; set to off.</p>
+![LFO](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/lfo.png?raw=true)
 
-			<h2><strong>Macros</strong></h2>
+A Low Frequency Oscillator that can be used to modulate various parameters.
 
-			<p><img alt="drone" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/macro.png?raw=true" /></p>
+* Speed: the rate of the oscillator. Low is slow, high is fast. 
+* Shape: The shape of the waveform
+* Sync: Syncs the LFO to a master clock
 
-			<p>To Sustain all four voices at once make sure each has &ldquo;Cycle&rdquo; set to off.</p>
+**Sequencer**
 
-			<ul>
-			</ul>
-			</td>
-			<td style="width:575px">
-			<p><img alt="granular" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" style="float:left" /></p>
+![seq](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/seq.png?raw=true)
 
-			<h2>&nbsp;</h2>
+A 16 step sequencer that can be used to modulate various parameters.
 
-			<h2>&nbsp;</h2>
+* Tempo: The rate at which the sequencer goes from one step to the next
+* Mult: Multiplies the tempo
+* Dir: Sets the direction and number of steps
+* Skew: ??
+* Smooth: Smooths the output signal 
 
-			<h2>&nbsp;</h2>
+**Looping Envelopes**
 
-			<h2>&nbsp;</h2>
+![loopenve](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/loopenv.png?raw=true)
 
-			<h2>&nbsp;</h2>
+An AR envelope that repeats after the end of the release stage.
 
-			<h2><strong>LFO</strong></h2>
+* Attack: the attack stage of the envelope
+* Release: the release stage of the envelope 
+* Tempo: The rate at which the envelope goes from one stage to the next
+* Mult: Multiplies the tempo
 
-			<p>A LowFrequency Oscillator that can be used to modulate various parameters.</p>
+**Drone Mode**
 
-			<p><img alt="LFO" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/lfo.png?raw=true" /></p>
+![drone](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/drone.png?raw=true)
 
-			<ul>
-				<li>Speed: the rate of the oscillator. Low is slow, high is fast.</li>
-				<li>Shape: The shape of the waveform</li>
-				<li>Sync: Syncs the LFO to a master clock</li>
-			</ul>
-
-			<h2><strong>Sequencer</strong></h2>
-
-			<p><img alt="seq" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/seq.png?raw=true" /></p>
-
-			<p>A 16 step sequencer that can be used to modulate various parameters.</p>
-
-			<ul>
-				<li>Tempo: The rate at which the sequencer goes from one step to the next</li>
-				<li>Mult: Multiplies the tempo</li>
-				<li>Dir: Sets the direction and number of steps</li>
-				<li>Skew: warps the tempo signal</li>
-				<li>Smooth: Smooths the output signal</li>
-			</ul>
-
-			<p>&nbsp;</p>
-
-			<h2><strong>Looping Envelopes</strong></h2>
-
-			<p><img alt="loopenve" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/loopenv.png?raw=true" /></p>
-
-			<p>An AR envelope that repeats after the end of the release stage.</p>
-
-			<ul>
-				<li>Attack: the attack stage of the envelope</li>
-				<li>Release: the release stage of the envelope</li>
-				<li>Tempo: The rate at which the envelope goes from one stage to the next</li>
-				<li>Mult: Multiplies the tempo</li>
-			</ul>
-			</td>
-		</tr>
-	</tbody>
-</table>
+When the Drone button is enabled Oi, Grandad! will hold a note until the button is disabled. To Sustain all four voices at once make sure each has "Cycle" set to off. 
