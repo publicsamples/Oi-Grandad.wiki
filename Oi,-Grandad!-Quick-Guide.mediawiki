@@ -4,13 +4,10 @@
 
 <p><strong>The Synth section</strong></p>
 
-<table>
+<table border="0" cellpadding="1" cellspacing="1" style="width:100%">
 	<tbody>
 		<tr>
-		
-		</tr>
-		<tr>
-			<td style="width:100%">Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
+			<td style="width:597px">Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
 			<ul>
 				<li><strong>Waveform</strong>: the currently loaded sample</li>
 				<li><strong>Volume</strong>: loudness</li>
@@ -32,14 +29,25 @@
 				<li><strong>Cycle</strong>: With the cycle switch turn to off the sample will play with each successive note played, when it&rsquo;s turned on it will trigger every 4th note. When all 4 voices are set to Cycle we have 4 voice polyphony.</li>
 			</ul>
 			</td>
-			<td style="width:452px">
-			<table>
-				<tbody>
-					<tr>
-						<td><img alt="granular" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" /></td>
-					</tr>
-				</tbody>
-			</table>
+			<td style="width:587px"><img alt="granular" src="https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true" /></td>
+		</tr>
+	</tbody>
+</table>
+
+<table>
+	<tbody>
+		<tr>
+			<th style="width: 479px;">&nbsp;</th>
+			<th style="width: 702px;">&nbsp;</th>
+		</tr>
+		<tr>
+			<td style="width:479px">
+			<ul>
+				<li>&nbsp;</li>
+			</ul>
+			</td>
+			<td style="width:702px">
+			<p>&nbsp;</p>
 			</td>
 		</tr>
 	</tbody>
@@ -166,3 +174,4 @@
 		</tr>
 	</tbody>
 </table>
+
