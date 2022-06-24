@@ -6,7 +6,26 @@ Oi, Grandad! is a four voice granular synthesiser with extensive modulation opti
 **The Synth section**
 |  |  |
 |----|---|
-|Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time. |![granular](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true)  |
+|<ul>
+	<li><strong>Waveform</strong>: the currently loaded sample</li>
+	<li><strong>Volume</strong>: loudness</li>
+	<li><strong>Position</strong>: Sets the current start position of the sample</li>
+	<li><strong>Grain</strong>: The size of each grain, small to large</li>
+	<li><strong>Pitch</strong>: A simple pitch control</li>
+	<li><strong>Dense</strong>: The density, or number of grains occurring at a given time</li>
+	<li><strong>Spread</strong>: Position grains randomly in the stereo field</li>
+	<li><strong>Detune</strong>: Detune grains from the base pitch</li>
+	<li><strong>Mod</strong>: Sets the modulation destination and amount</li>
+	<li><strong>Filter</strong>: A simple multimode filter</li>
+	<li><strong>Pan</strong>: pans the signal from left to right</li>
+	<li><strong>Attack</strong>: the attack stage of the envelope</li>
+	<li><strong>Release</strong>: the release stage of the envelope</li>
+	<li><strong>Time</strong>: The delay time</li>
+	<li><strong>Feed</strong>: feedback control</li>
+	<li><strong>Mix</strong>: mixes in the effect signa</li>
+	<li><strong>Sync</strong>: On Syncs the delay time to musical divisions, off is MS</li>
+	<li><strong>Cycle</strong>: With the cycle switch turn to off the sample will play with each successive note played, when it&rsquo;s turned on it will trigger every 4th note. When all 4 voices are set to Cycle we have 4 voice polyphony.</li>
+</ul> |![granular](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true)  |
 
 * Waveform: the currently loaded sample
 * Volume: loudness
