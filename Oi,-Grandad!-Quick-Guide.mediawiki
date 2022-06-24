@@ -10,7 +10,7 @@
 			<td style="width:634px">
 			<h2 style="text-align:center"><strong>The Synth section</strong></h2>
 
-			<h2>Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.</h2>
+			<p>Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.</p>
 
 			<ul>
 				<li><span style="font-size:12px">Waveform: the currently loaded sample</span></li>
