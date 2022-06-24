@@ -1,8 +1,3 @@
-
-***
-
-***
-
 Please note, this guide assumes some familiarity with [Granular synthesis](https://en.wikipedia.org/wiki/Granular_synthesis)
 
 Oi, Grandad! is a four voice granular synthesiser with extensive modulation options. 
