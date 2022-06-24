@@ -2,8 +2,8 @@ Please note, this guide assumes some familiarity with [Granular synthesis](https
 
 Oi, Grandad! is a four voice granular synthesiser with extensive modulation options. 
 
-**The Synth section**
-|  |  |
+
+|The Synth section  |  |
 |--|---|
 |Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time. |![granular](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/granarea.png?raw=true)    |
 
