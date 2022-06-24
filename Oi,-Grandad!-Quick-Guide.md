@@ -7,11 +7,11 @@
 <table>
 	<tbody>
 		<tr>
-			<th style="width: 545px;">&nbsp;</th>
-			<th style="width: 636px;">&nbsp;</th>
+			<th style="width: 729px;">&nbsp;</th>
+			<th style="width: 452px;">&nbsp;</th>
 		</tr>
 		<tr>
-			<td style="width:545px">Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
+			<td style="width:729px">Oi, Grandad! has four identical granular voices that can be played all at once, or cycle through each voice at a time.
 			<ul>
 				<li><strong>Waveform</strong>: the currently loaded sample</li>
 				<li><strong>Volume</strong>: loudness</li>
@@ -33,7 +33,7 @@
 				<li><strong>Cycle</strong>: With the cycle switch turn to off the sample will play with each successive note played, when it&rsquo;s turned on it will trigger every 4th note. When all 4 voices are set to Cycle we have 4 voice polyphony.</li>
 			</ul>
 			</td>
-			<td style="width:636px">
+			<td style="width:452px">
 			<table>
 				<tbody>
 					<tr>
@@ -49,8 +49,8 @@
 <table style="width:1195px">
 	<tbody>
 		<tr>
-			<th style="width: 549px;">&nbsp;</th>
-			<th style="width: 630px;">&nbsp;</th>
+			<th style="width:549px">&nbsp;</th>
+			<th style="width:630px">&nbsp;</th>
 		</tr>
 		<tr>
 			<td style="width:549px"><strong>LFO</strong>
