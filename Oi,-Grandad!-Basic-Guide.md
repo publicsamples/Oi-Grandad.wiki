@@ -1,7 +1,9 @@
 # Installation
 
 Copy "oi grandad.component" to Users/USERNAME/Library/Audio/Plug-ins/Components
+
 Copy ""oi grandad.vst3" to Users/USERNAME/Library/Audio/Plug-ins/VST3
+
 Copy "modularsamples" folder to Users/USERNAME/Library/Application Support
 
 On loading your DAW you may run into the message "“the developer cannot be verified”." to bypass this see this page:
