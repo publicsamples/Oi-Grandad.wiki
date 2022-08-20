@@ -12,17 +12,7 @@ Oi, Grandad! consists of four voices with identical controls. In most cases, the
 
 |The Granular Section  |  |
 |--|--|
-|**Position:** Determines the position of the grain.
-
-**Grain:** Determines the size of the grain.
-
-**Spread**: Pans grains
-
-**Density**: Sets the number of overlapping grains
-
-**Detune**: Offsets the pitch of the grains
-
-**Pitch**: The pitch of the sound. The switch "syncs" pitch to the project tempo, the small knob divides the clock value.  | ![The granular section](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/granula.png?raw=true) |
+|**Position:** Determines the position of the grain. **Grain:** Determines the size of the grain. **Spread**: Pans grains **Density**: Sets the number of overlapping grains **Detune**: Offsets the pitch of the grains **Pitch**: The pitch of the sound. The switch "syncs" pitch to the project tempo, the small knob divides the clock value.  | ![The granular section](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/granula.png?raw=true) |
 
 
 
