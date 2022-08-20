@@ -1,9 +1,4 @@
-
-​
-
-# Oi, Grandad! Quick Guide
-
-**The Synthesizer**
+# **The Synthesizer**
 
 Oi, Grandad! consists of four voices with identical controls. In most cases, these controls can be modulated using the step sequencers or the internal tracking. When a control can be modulated, a menu ​ to select the modulator and an attentuator to set the mod amount ![](data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw== "Click and drag to move")​ will be displayed next to it.
 
