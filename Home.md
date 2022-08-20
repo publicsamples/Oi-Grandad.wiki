@@ -1,10 +1,73 @@
-<h2 style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; box-sizing: border-box; margin-top: 0px; margin-bottom: 0.5rem; font-weight: 500; line-height: 1.2; font-size: 2rem; color: rgb(55, 63, 81); font-family: arial; text-align: left;">Oi, Grandad! Quick Guide</h2><p style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem; text-align: justify; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: arial; font-size: 18px; font-weight: 300;"><strong style="box-sizing: border-box; font-weight: bolder;">The Synthesizer</strong></p><p style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem; text-align: justify; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: arial; font-size: 18px; font-weight: 300;">Oi, Grandad! consists of four voices with identical controls. In most cases, these controls can be modulated using the step sequencers or the internal tracking. When a control can be modulated, a menu <img alt="modulation selector" data-entity-type="file" data-entity-uuid="4ad8afb6-ea9c-4cea-8be1-98ea251d4c61" height="18" src="http://127.0.0.1:8888/sites/default/files/inline-images/modsel.png" width="27" loading="lazy" style="box-sizing: border-box; border: 0px none; vertical-align: middle; max-width: 100%;"> to select the modulator and an attentuator to set the mod amount <img alt="mod depth" data-entity-type="file" data-entity-uuid="33e5b077-5a71-4601-a934-dbc9f40935f3" height="25" src="http://127.0.0.1:8888/sites/default/files/inline-images/knob.png" width="23" loading="lazy" style="box-sizing: border-box; border: 0px none; vertical-align: middle; max-width: 100%;"> will be displayed next to it.</p>
 
-Waveform: Displays the loaded sample. To load a different sample, drag it on this area, or right click for a browser window |  
--- | --
-The Granular Section Position: Determines the position of the grain.Grain: Determines the size of the grain.Spread: Pans grainsDensity: Sets the number of overlapping grainsDetune: Offsets the pitch of the grainsPitch: The pitch of the sound. The switch "syncs" pitch to the project tempo, the small knob divides the clock value. |  
-FilterCutoff: The filter CutoffRes: Resonance amountMix: Mixes between a dry and fully filtered signal Type: The filter type (Low pass, band pass, high pass) |  
-AmpVol: The loudness of the voicePan: The position in the stereo imageADSR: A simple amplitude envelope |  
-DelayTime: The delay timeFeed: FeedbackMix: Mix between a dry and wet signalSync: Sync the delay to project tempo |  
+​
 
-<p style="font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; text-decoration: none; box-sizing: border-box; margin-top: 0px; margin-bottom: 1rem; text-align: justify; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: arial; font-size: 18px; font-weight: 300;"> </p>
+## Oi, Grandad! Quick Guide
+
+**The Synthesizer**
+
+Oi, Grandad! consists of four voices with identical controls. In most cases, these controls can be modulated using the step sequencers or the internal tracking. When a control can be modulated, a menu ​ to select the modulator and an attentuator to set the mod amount ![](data:image/gif;base64,R0lGODlhAQABAPABAP///wAAACH5BAEKAAAALAAAAAABAAEAAAICRAEAOw== "Click and drag to move")​ will be displayed next to it.
+|**Waveform**:  |  |
+|--|--|
+| Displays the loaded sample. To load a different sample, drag it on this area, or right click for a browser window |![The granular section](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/wave.png?raw=true)|
+
+|The Granular Section  |  |
+|--|--|
+|**Position:** Determines the position of the grain.
+
+**Grain:** Determines the size of the grain.
+
+**Spread**: Pans grains
+
+**Density**: Sets the number of overlapping grains
+
+**Detune**: Offsets the pitch of the grains
+
+**Pitch**: The pitch of the sound. The switch "syncs" pitch to the project tempo, the small knob divides the clock value.  | ![The granular section](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/granula.png?raw=true) |
+
+
+
+
+
+|Filter  |  |
+|--|--|
+|
+**Cutoff**: The filter Cutoff
+**Res**: Resonance amount
+**Mix**: Mixes between a dry and fully filtered signal
+**Type**: The filter type (Low pass, band pass, high pass)
+  |![The granular section](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/filter.png?raw=true)  |
+
+
+
+
+
+
+
+
+
+
+**Amp**
+
+**Vol**: The loudness of the voice
+
+**Pan**: The position in the stereo image
+
+**ADSR**: A simple amplitude envelope
+
+![The granular section](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/amp.png?raw=true)
+
+**Delay**
+
+**Time**: The delay time
+
+**Feed**: Feedback
+
+**Mix**: Mix between a dry and wet signal
+
+**Sync**: Sync the delay to project tempo
+
+![The granular section](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/delay.png?raw=true)
+
+  
+
+​
