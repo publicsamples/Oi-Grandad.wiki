@@ -8,10 +8,10 @@ Modulation Depth:  ![enter image description here](https://raw.githubusercontent
 
 ![The granular section](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/granarea.png?raw=true)
 
- - **Waveform**: Displays the loaded sample. To load a different sample, drag it on this area, or right click for a browser window
+ - **Waveform**: Displays the loaded sample. To load a different sample, drag it on this area, right click to open a browser window or select a waveform from the factory bank using the buttons to the left of the waveform
  -  **Position:** Determines the position of the grain.
   -  **Grain:** Determines the size of the grain.
- -   **Spread**: Pans grains
+ -   **Spread**: spreads the grains
 -   **Density**: Sets the number of overlapping grains
 -   **Detune**: Offsets the pitch of the grains
 -   **Pitch**: The pitch of the sound. The switch "syncs" pitch to the project tempo, the small knob divides the clock value.
@@ -20,10 +20,7 @@ Modulation Depth:  ![enter image description here](https://raw.githubusercontent
 
  ![The granular section](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/filter.png?raw=true)  
 
-- **Cutoff**: The filter Cutoff
-- **Res**: Resonance amount
-- **Mix**: Mixes between a dry and fully filtered signal
-- **Type**: The filter type (Low pass, band pass, high pass)
+A Standard multimode filter with modulation and the unusual addition of a mix control
 
 **Amp**
 
@@ -32,6 +29,7 @@ Modulation Depth:  ![enter image description here](https://raw.githubusercontent
 - **Vol**: The loudness of the voice
 - **Pan**: The position in the stereo image
 - **ADSR**: A simple amplitude envelope
+**Out**: Sets the output channel when using the Multichannel plugin 
 
 **Delay**
 
@@ -62,7 +60,7 @@ Oi, Grandad! features 12 flexible modulators. Depending on how they are configur
 
 ![The sequencers](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/out.png?raw=true)
 
-**Out**: Sets the output channel when using the Multichannel plugin 
+
 
 ![The sequencers](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/drone.png?raw=true)
 
