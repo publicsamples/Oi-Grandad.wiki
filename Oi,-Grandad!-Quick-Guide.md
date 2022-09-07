@@ -1,6 +1,5 @@
 
 Oi, Grandad! consists of four voices with identical controls. In most cases, these controls can be modulated using the step sequencers or the internal tracking. When a control can be modulated, a menu ​to select the modulator and an attenuator to set the mod amount will be displayed next to it.
-
 ![enter image description here](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/mod.png?raw=true)
 
 ## **The voice**:
@@ -28,7 +27,8 @@ A Standard multimode filter with modulation and the unusual addition of a mix co
 - **Vol**: The loudness of the voice
 - **Pan**: The position in the stereo image
 - **ADSR**: A simple amplitude envelope
-**Out**: Sets the output channel when using the Multichannel plugin 
+- **Out**: Sets the output channel when using the Multichannel plugin 
+- **Mod Out**: increases the modulation gain of the voices 
 
 **Delay**
 
@@ -41,7 +41,7 @@ A Standard multimode filter with modulation and the unusual addition of a mix co
 
 ## **The Modulators**
 
-Oi, Grandad! features 12 flexible modulators. Depending on how they are configured they can act as envelopes, LFOs or step sequencers.
+Oi, Grandad! features 12 flexible modulators. Depending on how they are configured they can act as envelopes, LFOs envelope followers or step sequencers.
 
 ![The sequencers](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/graphseq.png?raw=true)
 
@@ -49,10 +49,13 @@ Oi, Grandad! features 12 flexible modulators. Depending on how they are configur
 - **Multi**: Divides the clock
 - **Mod**: Modulates the tempo 
 - **Trig**: Determines the trigger source
+- **Dir:** Switch between forwards and backards
+- **One:** One shot mode, the modulator will not repeat once it has completed it's cycle.
 - **Type**: Selects between a graph, or step modulator
 
 ![The sequencers](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/stepseq.png?raw=true)
 
+*When in graph mode right click removes selected points. When in step mode, right click creates "ruler", allowing you to draw straight lines.*
 
 
 ## **Misc**
