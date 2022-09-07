@@ -1,5 +1,6 @@
 
 Oi, Grandad! consists of four voices with identical controls. In most cases, these controls can be modulated using the step sequencers or the internal tracking. When a control can be modulated, a menu ​to select the modulator and an attenuator to set the mod amount will be displayed next to it.
+
 ![enter image description here](https://github.com/publicsamples/Oi-Grandad/blob/main/oi%20grandad/wiki-images/mod.png?raw=true)
 
 ## **The voice**:
