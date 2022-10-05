@@ -7,7 +7,7 @@ Oi, Grandad! consists of four voices with identical controls. In most cases, the
 
 ![The granular section](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/granarea.png?raw=true)
 
- - **Waveform**: Displays the loaded sample. To load a different sample, drag it on this area, right click to open a browser window or select a waveform from the factory bank using the buttons to the left of the waveform
+ - **Waveform**: Displays the loaded sample. To load a different sample, drag it on this area or right click to open a browser window.
  -  **Position:** Determines the position of the grain.
   -  **Grain:** Determines the size of the grain.
  -   **Spread**: spreads the grains
