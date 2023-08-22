@@ -56,7 +56,7 @@ Oi, Grandad! features 12 flexible modulators. Depending on how they are configur
 
 ![The sequencers](https://raw.githubusercontent.com/publicsamples/Oi-Grandad/main/oi%20grandad/wiki-images/stepseq.png?raw=true)
 
-*When in graph mode right click removes selected points. When in step mode, right click creates "ruler", allowing you to draw straight lines.*
+*When in graph mode right click removes selected points, holding the right mouse button introduces a curve. When in step mode, right click creates "ruler", allowing you to draw straight lines.*
 
 
 ## **Misc**
