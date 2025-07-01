@@ -26,7 +26,7 @@ Windows C:\Users\AppData/Roaming\modularsamples
 
 Mac /Users/Library/Application Support/modularsamples/
 
-# Installation V1
+# Installation V2
 
 
 ********Linux********
