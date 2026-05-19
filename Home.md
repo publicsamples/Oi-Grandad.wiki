@@ -46,7 +46,7 @@ Extract and copy plugins to:
 Audio Unit: Library/Audio/Plug-Ins/Components/
 VST3: Library/Audio/Plug-Ins/VST3/
 
-2Extract the content zip and copy the oi grandad folder Library/Application Support/modularsamples/
+Extract the content zip and copy the oi grandad folder Library/Application Support/modularsamples/
 
 
 ********Samples and presets********
