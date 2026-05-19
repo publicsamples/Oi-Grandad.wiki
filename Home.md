@@ -33,20 +33,15 @@ Mac /Users/Library/Application Support/modularsamples/
 
 Copy oi grandad.vst3 to User/Home/vst3
 
+
 ********Windows********
 
 Copy oi grandad.vst3 to C:\Program Files\Common Files\VST3
 
 ********Mac********
   
-### **Mac OS**
-
-Extract and copy plugins to:
-
 Audio Unit: Library/Audio/Plug-Ins/Components/
 VST3: Library/Audio/Plug-Ins/VST3/
-
-Extract the content zip and copy the oi grandad folder Library/Application Support/modularsamples/
 
 
 ********Samples and presets********
