@@ -31,21 +31,29 @@ Mac /Users/Library/Application Support/modularsamples/
 
 ********Linux********
 
-Copy OiGrandad2.vst3 to User/Home/vst3
+Copy oi grandad.vst3 to User/Home/vst3
 
 ********Windows********
 
-Copy OiGrandad2.vst3 to C:\Program Files\Common Files\VST3
+Copy oi grandad.vst3 to C:\Program Files\Common Files\VST3
 
 ********Mac********
   
-Download the zip and run the installer
+### **Mac OS**
+
+Extract and copy plugins to:
+
+Audio Unit: Library/Audio/Plug-Ins/Components/
+VST3: Library/Audio/Plug-Ins/VST3/
+
+2Extract the content zip and copy the oi grandad folder Library/Application Support/modularsamples/
+
 
 ********Samples and presets********
 
 Before installation be sure to backup any presets you have created for Oi, Grandad!
 
-Extract the zip file and the copy the OiGrandad2 folder to:
+Extract the zip file and the copy the oi grandad folder to:
 
 Linux User/Home/.config/modularsamples/
 
